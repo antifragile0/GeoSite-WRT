@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "http-intake.logs.us5.datadoghq.com",
+        "o1158394.ingest.us.sentry.io",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "paypalbeacon.com",
+        "dc.services.visualstudio.com",
+        "rt.services.visualstudio.com",
+        "firebaselogging-pa.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "cafe.github.com",
+        "collector.github.com",
+        "akstat.io",
+        "cloudflareinsights.com",
+        "incoming.telemetry.mozilla.org",
+        "incoming-telemetry.thunderbird.net",
+        "adobestats.io",
+        "applicationinsights.io",
+        "applicationinsights.net",
+        "aria.ms",
+        "data.microsoft.com",
+        "telemetry.microsoft.com",
+        "in.applicationinsights.azure.com",
+        "dc.applicationinsights.azure.com",
+        "live.applicationinsights.azure.com",
+        "sentry.ppy.sh"
+      ],
+      "domain_suffix": [
+        ".paypalbeacon.com",
+        ".cafe.github.com",
+        ".collector.github.com",
+        ".akstat.io",
+        ".cloudflareinsights.com",
+        ".adobestats.io",
+        ".applicationinsights.io",
+        ".applicationinsights.net",
+        ".aria.ms",
+        ".data.microsoft.com",
+        ".telemetry.microsoft.com",
+        ".in.applicationinsights.azure.com"
+      ]
+    }
+  ]
+}
