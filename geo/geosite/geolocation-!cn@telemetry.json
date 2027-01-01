@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        "ffe390afd658c19dcbf707e0597b846d.de",
+        "cloudflareinsights.com",
+        "akstat.io",
+        "http-intake.logs.us5.datadoghq.com",
+        "o1158394.ingest.us.sentry.io",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "paypalbeacon.com",
+        "sentry.ppy.sh",
+        "analytics-sg.tiktok.com",
+        "analytics.tiktok.com",
+        "adobestats.io",
+        "applicationinsights.io",
+        "applicationinsights.net",
+        "aria.ms",
+        "data.microsoft.com",
+        "telemetry.microsoft.com",
+        "cafe.github.com",
+        "collector.github.com",
+        "dc.services.visualstudio.com",
+        "rt.services.visualstudio.com",
+        "applicationinsights.azure.com",
+        "firebaselogging-pa.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "incoming.telemetry.mozilla.org",
+        "incoming-telemetry.thunderbird.net",
+        "stats.wordpress.com",
+        "stats.wp.com"
+      ],
+      "domain_suffix": [
+        ".ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        ".ffe390afd658c19dcbf707e0597b846d.de",
+        ".cloudflareinsights.com",
+        ".akstat.io",
+        ".paypalbeacon.com",
+        ".analytics-sg.tiktok.com",
+        ".analytics.tiktok.com",
+        ".adobestats.io",
+        ".applicationinsights.io",
+        ".applicationinsights.net",
+        ".aria.ms",
+        ".data.microsoft.com",
+        ".telemetry.microsoft.com",
+        ".cafe.github.com",
+        ".collector.github.com",
+        ".applicationinsights.azure.com"
+      ]
+    }
+  ]
+}
